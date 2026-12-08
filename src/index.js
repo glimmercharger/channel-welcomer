@@ -7,7 +7,7 @@ const {
   SLACK_APP_TOKEN,
   WELCOME_CHANNEL_IDS = "", // comma-separated channel IDs; empty = every channel the bot is in
   PING_USER_ID, // the person to ping when someone joins (e.g. wkc)
-  WELCOME_MESSAGE = "hii welcome to my kitchen! {user}\n({ping} get in here!!!)",
+  WELCOME_MESSAGE = "hii welcome to my kitchen! {user}\n({ping} get in here!)",
 } = process.env;
 
 for (const [name, value] of Object.entries({ SLACK_BOT_TOKEN, SLACK_APP_TOKEN, PING_USER_ID })) {
