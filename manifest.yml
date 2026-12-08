@@ -1,0 +1,22 @@
+display_information:
+  name: kitchen-welcome
+  description: Welcomes people to the kitchen
+features:
+  bot_user:
+    display_name: kitchen-welcome
+    always_online: true
+oauth_config:
+  scopes:
+    bot:
+      - channels:read
+      - groups:read
+      - chat:write
+settings:
+  event_subscriptions:
+    bot_events:
+      - member_joined_channel
+  interactivity:
+    is_enabled: false
+  org_deploy_enabled: false
+  socket_mode_enabled: true
+  token_rotation_enabled: false

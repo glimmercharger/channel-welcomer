@@ -1,0 +1,16 @@
+{
+  "name": "channel-welcomer",
+  "version": "1.0.0",
+  "description": "Slack bot that welcomes people when they join a channel",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@slack/bolt": "^4.1.0"
+  }
+}
